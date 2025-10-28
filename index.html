@@ -27,14 +27,16 @@
             text-align: center;
             background: rgba(255, 255, 255, 0.1);
             backdrop-filter: blur(10px);
-            padding: 40px;
+            padding: 40px 20px;
             border-radius: 20px;
             box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            max-width: 600px;
+            width: 100%;
         }
 
         h1 {
             color: white;
-            font-size: 2.5rem;
+            font-size: clamp(1.8rem, 5vw, 2.5rem);
             margin-bottom: 20px;
             text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
         }
@@ -43,8 +45,9 @@
         .scoreboard {
             display: flex;
             justify-content: center;
-            gap: 20px;
+            gap: 15px;
             margin-bottom: 20px;
+            flex-wrap: wrap;
         }
 
         .score-card {
@@ -52,8 +55,10 @@
             backdrop-filter: blur(10px);
             border: 2px solid rgba(255, 255, 255, 0.3);
             border-radius: 15px;
-            padding: 15px 30px;
-            min-width: 140px;
+            padding: 12px 20px;
+            min-width: 110px;
+            flex: 1;
+            max-width: 150px;
             transition: all 0.3s ease;
         }
 
@@ -64,20 +69,20 @@
 
         .score-label {
             color: rgba(255, 255, 255, 0.9);
-            font-size: 0.9rem;
+            font-size: clamp(0.75rem, 2vw, 0.9rem);
             font-weight: 600;
             margin-bottom: 5px;
         }
 
         .score-value {
             color: white;
-            font-size: 2.5rem;
+            font-size: clamp(1.8rem, 5vw, 2.5rem);
             font-weight: 700;
             text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
         }
 
         .player-icon {
-            font-size: 1.2rem;
+            font-size: clamp(1rem, 2.5vw, 1.2rem);
             margin-right: 5px;
         }
 
@@ -102,7 +107,7 @@
         /* Indikator giliran pemain */
         .turn-indicator {
             color: white;
-            font-size: 1.2rem;
+            font-size: clamp(1rem, 3vw, 1.2rem);
             margin-bottom: 20px;
             font-weight: 600;
         }
@@ -110,20 +115,21 @@
         /* Papan permainan 3x3 */
         .board {
             display: grid;
-            grid-template-columns: repeat(3, 120px);
+            grid-template-columns: repeat(3, minmax(80px, 120px));
             grid-gap: 10px;
             margin: 0 auto 30px;
             justify-content: center;
+            max-width: 400px;
         }
 
         /* Setiap kotak di papan */
         .cell {
-            width: 120px;
-            height: 120px;
+            width: 100%;
+            aspect-ratio: 1;
             background: rgba(255, 255, 255, 0.2);
             border: 3px solid rgba(255, 255, 255, 0.3);
             border-radius: 15px;
-            font-size: 3rem;
+            font-size: clamp(2rem, 8vw, 3rem);
             font-weight: bold;
             color: white;
             cursor: pointer;
@@ -172,8 +178,8 @@
             background: white;
             color: #667eea;
             border: none;
-            padding: 15px 40px;
-            font-size: 1.1rem;
+            padding: 12px 30px;
+            font-size: clamp(0.95rem, 2.5vw, 1.1rem);
             font-weight: 600;
             border-radius: 50px;
             cursor: pointer;
@@ -198,15 +204,17 @@
             left: 50%;
             transform: translate(-50%, -50%) scale(0);
             background: white;
-            padding: 40px 60px;
+            padding: 30px 40px;
             border-radius: 20px;
-            font-size: 2rem;
+            font-size: clamp(1.5rem, 5vw, 2rem);
             font-weight: 700;
             color: #667eea;
             box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
             z-index: 1000;
             opacity: 0;
             transition: all 0.4s ease;
+            max-width: 90%;
+            text-align: center;
         }
 
         /* Animasi munculnya pesan */
@@ -232,6 +240,43 @@
         .overlay.show {
             opacity: 1;
             pointer-events: all;
+        }
+
+        /* Media Queries untuk perangkat kecil */
+        @media (max-width: 480px) {
+            .container {
+                padding: 20px 15px;
+            }
+
+            .board {
+                grid-template-columns: repeat(3, minmax(70px, 100px));
+                grid-gap: 8px;
+            }
+
+            .score-card {
+                padding: 10px 15px;
+                min-width: 90px;
+            }
+
+            .restart-btn {
+                padding: 10px 25px;
+            }
+
+            .message {
+                padding: 25px 30px;
+            }
+        }
+
+        @media (max-width: 360px) {
+            .board {
+                grid-template-columns: repeat(3, minmax(60px, 85px));
+                grid-gap: 6px;
+            }
+
+            .score-card {
+                padding: 8px 12px;
+                min-width: 80px;
+            }
         }
     </style>
 </head>
