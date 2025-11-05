@@ -14,7 +14,6 @@
 
         body {
             font-family: 'Poppins', sans-serif;
-            /* Background gradasi biru ke ungu */
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             min-height: 100vh;
             display: flex;
@@ -39,6 +38,207 @@
             font-size: clamp(1.8rem, 5vw, 2.5rem);
             margin-bottom: 20px;
             text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Mode Selection Screen */
+        .mode-selection {
+            display: block;
+        }
+
+        .mode-selection.hidden {
+            display: none;
+        }
+
+        .mode-title {
+            color: white;
+            font-size: clamp(1.2rem, 3vw, 1.5rem);
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+
+        .mode-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        .mode-btn {
+            background: white;
+            color: #667eea;
+            border: none;
+            padding: 20px 30px;
+            font-size: clamp(1rem, 2.5vw, 1.2rem);
+            font-weight: 600;
+            border-radius: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .mode-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+            background: #f0f0f0;
+        }
+
+        .mode-btn:active {
+            transform: translateY(-2px);
+        }
+
+        .mode-icon {
+            font-size: clamp(1.5rem, 4vw, 2rem);
+        }
+
+        /* Player Name Input Screen */
+        .name-input-screen {
+            display: none;
+        }
+
+        .name-input-screen.active {
+            display: block;
+        }
+
+        .name-input-title {
+            color: white;
+            font-size: clamp(1.2rem, 3vw, 1.5rem);
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+
+        .name-input-form {
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        .input-group {
+            margin-bottom: 25px;
+            text-align: left;
+        }
+
+        .input-label {
+            display: block;
+            color: white;
+            font-size: clamp(0.95rem, 2.5vw, 1.1rem);
+            font-weight: 600;
+            margin-bottom: 10px;
+            padding-left: 5px;
+        }
+
+        .player-input {
+            width: 100%;
+            padding: 15px 20px;
+            font-size: clamp(1rem, 2.5vw, 1.1rem);
+            font-family: 'Poppins', sans-serif;
+            border: 3px solid rgba(255, 255, 255, 0.3);
+            border-radius: 15px;
+            background: rgba(255, 255, 255, 0.9);
+            color: #667eea;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            outline: none;
+        }
+
+        .player-input:focus {
+            border-color: white;
+            background: white;
+            box-shadow: 0 4px 15px rgba(255, 255, 255, 0.3);
+        }
+
+        .player-input::placeholder {
+            color: rgba(102, 126, 234, 0.5);
+            font-weight: 500;
+        }
+
+        .form-buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .form-btn {
+            flex: 1;
+            background: white;
+            color: #667eea;
+            border: none;
+            padding: 15px 25px;
+            font-size: clamp(1rem, 2.5vw, 1.1rem);
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .form-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .form-btn:active {
+            transform: translateY(-1px);
+        }
+
+        .form-btn.secondary {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .form-btn.secondary:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        /* Game Screen */
+        .game-screen {
+            display: none;
+        }
+
+        .game-screen.active {
+            display: block;
+        }
+
+        .game-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .mode-badge {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 8px 15px;
+            border-radius: 20px;
+            color: white;
+            font-size: clamp(0.8rem, 2vw, 0.9rem);
+            font-weight: 600;
+        }
+
+        .back-btn {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            padding: 8px 15px;
+            font-size: clamp(0.8rem, 2vw, 0.9rem);
+            font-weight: 600;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .back-btn:hover {
+            background: rgba(255, 255, 255, 0.3);
+            border-color: rgba(255, 255, 255, 0.5);
         }
 
         /* Scoreboard */
@@ -86,7 +286,6 @@
             margin-right: 5px;
         }
 
-        /* Animasi skor bertambah */
         @keyframes scoreUp {
             0% {
                 transform: scale(1);
@@ -104,7 +303,6 @@
             animation: scoreUp 0.5s ease;
         }
 
-        /* Indikator giliran pemain */
         .turn-indicator {
             color: white;
             font-size: clamp(1rem, 3vw, 1.2rem);
@@ -112,7 +310,6 @@
             font-weight: 600;
         }
 
-        /* Papan permainan 3x3 */
         .board {
             display: grid;
             grid-template-columns: repeat(3, minmax(80px, 120px));
@@ -122,7 +319,6 @@
             max-width: 400px;
         }
 
-        /* Setiap kotak di papan */
         .cell {
             width: 100%;
             aspect-ratio: 1;
@@ -140,14 +336,12 @@
             backdrop-filter: blur(5px);
         }
 
-        /* Efek hover pada kotak */
         .cell:hover {
             background: rgba(255, 255, 255, 0.3);
             transform: scale(1.05);
             border-color: rgba(255, 255, 255, 0.6);
         }
 
-        /* Kotak yang sudah terisi tidak bisa di-hover */
         .cell.taken {
             cursor: not-allowed;
         }
@@ -156,7 +350,6 @@
             transform: none;
         }
 
-        /* Animasi saat X atau O muncul */
         .cell.animate {
             animation: pop 0.3s ease;
         }
@@ -173,7 +366,6 @@
             }
         }
 
-        /* Tombol restart */
         .restart-btn {
             background: white;
             color: #667eea;
@@ -197,7 +389,6 @@
             transform: translateY(-1px);
         }
 
-        /* Pesan kemenangan/seri */
         .message {
             position: fixed;
             top: 50%;
@@ -217,13 +408,24 @@
             text-align: center;
         }
 
-        /* Animasi munculnya pesan */
         .message.show {
             transform: translate(-50%, -50%) scale(1);
             opacity: 1;
         }
 
-        /* Overlay gelap di belakang pesan */
+        .auto-restart-text {
+            font-size: clamp(0.9rem, 2.5vw, 1rem);
+            color: #667eea;
+            margin-top: 15px;
+            font-weight: 500;
+        }
+
+        .countdown {
+            display: inline-block;
+            min-width: 20px;
+            font-weight: 700;
+        }
+
         .overlay {
             position: fixed;
             top: 0;
@@ -242,7 +444,6 @@
             pointer-events: all;
         }
 
-        /* Media Queries untuk perangkat kecil */
         @media (max-width: 480px) {
             .container {
                 padding: 20px 15px;
@@ -265,6 +466,10 @@
             .message {
                 padding: 25px 30px;
             }
+
+            .game-info {
+                justify-content: center;
+            }
         }
 
         @media (max-width: 360px) {
@@ -284,66 +489,121 @@
     <div class="container">
         <h1>🎮 Tic Tac Toe</h1>
         
-        <!-- Scoreboard -->
-        <div class="scoreboard">
-            <div class="score-card">
-                <div class="score-label">
-                    <span class="player-icon">👤</span>Anda (X)
-                </div>
-                <div class="score-value" id="playerScore">0</div>
+        <!-- Mode Selection Screen -->
+        <div class="mode-selection" id="modeSelection">
+            <div class="mode-title">Pilih Mode Permainan</div>
+            <div class="mode-buttons">
+                <button class="mode-btn" id="vsComputerBtn">
+                    <span class="mode-icon">🤖</span>
+                    <span>Lawan Komputer</span>
+                </button>
+                <button class="mode-btn" id="vs1v1Btn">
+                    <span class="mode-icon">👥</span>
+                    <span>Mode 1v1</span>
+                </button>
             </div>
-            <div class="score-card">
-                <div class="score-label">
-                    <span class="player-icon">🤝</span>Seri
-                </div>
-                <div class="score-value" id="drawScore">0</div>
-            </div>
-            <div class="score-card">
-                <div class="score-label">
-                    <span class="player-icon">🤖</span>Komputer (O)
-                </div>
-                <div class="score-value" id="aiScore">0</div>
-            </div>
-        </div>
-        
-        <div class="turn-indicator" id="turnIndicator">Giliran Anda (X)</div>
-        
-        <!-- Papan permainan 3x3 -->
-        <div class="board" id="board">
-            <div class="cell" data-index="0"></div>
-            <div class="cell" data-index="1"></div>
-            <div class="cell" data-index="2"></div>
-            <div class="cell" data-index="3"></div>
-            <div class="cell" data-index="4"></div>
-            <div class="cell" data-index="5"></div>
-            <div class="cell" data-index="6"></div>
-            <div class="cell" data-index="7"></div>
-            <div class="cell" data-index="8"></div>
         </div>
 
-        <button class="restart-btn" id="restartBtn">🔄 Restart Game</button>
+        <!-- Player Name Input Screen (for 1v1 mode) -->
+        <div class="name-input-screen" id="nameInputScreen">
+            <div class="name-input-title">Masukkan Nama Pemain</div>
+            <div class="name-input-form">
+                <div class="input-group">
+                    <label class="input-label">❌ Pemain 1 (X)</label>
+                    <input 
+                        type="text" 
+                        class="player-input" 
+                        id="player1Name" 
+                        placeholder="Contoh: Budi" 
+                        maxlength="15"
+                        autocomplete="off"
+                    >
+                </div>
+                <div class="input-group">
+                    <label class="input-label">⭕ Pemain 2 (O)</label>
+                    <input 
+                        type="text" 
+                        class="player-input" 
+                        id="player2Name" 
+                        placeholder="Contoh: Ani" 
+                        maxlength="15"
+                        autocomplete="off"
+                    >
+                </div>
+                <div class="form-buttons">
+                    <button class="form-btn secondary" id="backToModeBtn">← Kembali</button>
+                    <button class="form-btn" id="startGameBtn">Mulai Main 🎮</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Screen -->
+        <div class="game-screen" id="gameScreen">
+            <div class="game-info">
+                <span class="mode-badge" id="modeBadge"></span>
+                <button class="back-btn" id="backBtn">← Kembali</button>
+            </div>
+
+            <div class="scoreboard">
+                <div class="score-card">
+                    <div class="score-label">
+                        <span class="player-icon">❌</span><span id="player1Label">Pemain X</span>
+                    </div>
+                    <div class="score-value" id="playerScore">0</div>
+                </div>
+                <div class="score-card">
+                    <div class="score-label">
+                        <span class="player-icon">🤝</span>Seri
+                    </div>
+                    <div class="score-value" id="drawScore">0</div>
+                </div>
+                <div class="score-card">
+                    <div class="score-label">
+                        <span class="player-icon">⭕</span><span id="player2Label">Pemain O</span>
+                    </div>
+                    <div class="score-value" id="aiScore">0</div>
+                </div>
+            </div>
+            
+            <div class="turn-indicator" id="turnIndicator">Giliran Anda (X)</div>
+            
+            <div class="board" id="board">
+                <div class="cell" data-index="0"></div>
+                <div class="cell" data-index="1"></div>
+                <div class="cell" data-index="2"></div>
+                <div class="cell" data-index="3"></div>
+                <div class="cell" data-index="4"></div>
+                <div class="cell" data-index="5"></div>
+                <div class="cell" data-index="6"></div>
+                <div class="cell" data-index="7"></div>
+                <div class="cell" data-index="8"></div>
+            </div>
+
+            <button class="restart-btn" id="restartBtn">🔄 Restart Game</button>
+        </div>
     </div>
 
-    <!-- Overlay dan pesan kemenangan -->
     <div class="overlay" id="overlay"></div>
     <div class="message" id="message"></div>
 
     <script>
-        // Variabel global untuk game
         let currentPlayer = 'X';
         let gameBoard = ['', '', '', '', '', '', '', '', ''];
         let gameActive = true;
+        let gameMode = ''; // 'vsComputer' or '1v1'
         const humanPlayer = 'X';
         const aiPlayer = 'O';
+        let autoRestartTimer = null;
+        let countdownInterval = null;
+        let player1NameStr = '';
+        let player2NameStr = '';
 
-        // Skor permainan
         let scores = {
             player: 0,
             ai: 0,
             draw: 0
         };
 
-        // Kombinasi menang yang mungkin
         const winningConditions = [
             [0, 1, 2],
             [3, 4, 5],
@@ -355,7 +615,6 @@
             [2, 4, 6]
         ];
 
-        // Sound Effects menggunakan Web Audio API
         let audioContext;
 
         function initAudio() {
@@ -375,7 +634,6 @@
             
             switch(type) {
                 case 'move':
-                    // Suara "pop" saat menempatkan X atau O
                     oscillator.frequency.value = 600;
                     oscillator.type = 'sine';
                     gainNode.gain.setValueAtTime(0.2, audioContext.currentTime);
@@ -385,8 +643,7 @@
                     break;
                     
                 case 'win':
-                    // Suara kemenangan (melodi naik)
-                    const frequencies = [523, 659, 784, 1047]; // C, E, G, C
+                    const frequencies = [523, 659, 784, 1047];
                     frequencies.forEach((freq, index) => {
                         const osc = audioContext.createOscillator();
                         const gain = audioContext.createGain();
@@ -399,10 +656,9 @@
                         osc.start(audioContext.currentTime + index * 0.1);
                         osc.stop(audioContext.currentTime + index * 0.1 + 0.2);
                     });
-                    return; // Skip default oscillator
+                    return;
                     
                 case 'draw':
-                    // Suara seri (nada datar)
                     oscillator.frequency.value = 400;
                     oscillator.type = 'triangle';
                     gainNode.gain.setValueAtTime(0.15, audioContext.currentTime);
@@ -413,7 +669,19 @@
             }
         }
 
-        // Ambil semua elemen DOM
+        const modeSelection = document.getElementById('modeSelection');
+        const nameInputScreen = document.getElementById('nameInputScreen');
+        const gameScreen = document.getElementById('gameScreen');
+        const vsComputerBtn = document.getElementById('vsComputerBtn');
+        const vs1v1Btn = document.getElementById('vs1v1Btn');
+        const backToModeBtn = document.getElementById('backToModeBtn');
+        const startGameBtn = document.getElementById('startGameBtn');
+        const player1NameInput = document.getElementById('player1Name');
+        const player2NameInput = document.getElementById('player2Name');
+        const backBtn = document.getElementById('backBtn');
+        const modeBadge = document.getElementById('modeBadge');
+        const player1Label = document.getElementById('player1Label');
+        const player2Label = document.getElementById('player2Label');
         const cells = document.querySelectorAll('.cell');
         const turnIndicator = document.getElementById('turnIndicator');
         const restartBtn = document.getElementById('restartBtn');
@@ -423,67 +691,150 @@
         const aiScoreEl = document.getElementById('aiScore');
         const drawScoreEl = document.getElementById('drawScore');
 
-        // Event listeners
-        cells.forEach(cell => {
-            cell.addEventListener('click', handleCellClick);
-        });
-
-        // Tombol restart
+        vsComputerBtn.addEventListener('click', () => startGame('vsComputer'));
+        vs1v1Btn.addEventListener('click', showNameInput);
+        backToModeBtn.addEventListener('click', backToModeSelection);
+        startGameBtn.addEventListener('click', startGame1v1);
+        backBtn.addEventListener('click', backToMenu);
+        cells.forEach(cell => cell.addEventListener('click', handleCellClick));
         restartBtn.addEventListener('click', restartGame);
         overlay.addEventListener('click', hideMessage);
 
-        // Fungsi ketika kotak diklik oleh pemain
+        // Enter key untuk submit form
+        player1NameInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                player2NameInput.focus();
+            }
+        });
+
+        player2NameInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                startGame1v1();
+            }
+        });
+
+        function showNameInput() {
+            modeSelection.classList.add('hidden');
+            nameInputScreen.classList.add('active');
+            // Clear previous names
+            player1NameInput.value = '';
+            player2NameInput.value = '';
+            // Focus ke input pertama
+            setTimeout(() => player1NameInput.focus(), 100);
+        }
+
+        function backToModeSelection() {
+            nameInputScreen.classList.remove('active');
+            modeSelection.classList.remove('hidden');
+        }
+
+        function startGame1v1() {
+            // Ambil nama pemain atau gunakan default
+            player1NameStr = player1NameInput.value.trim() || 'Pemain 1';
+            player2NameStr = player2NameInput.value.trim() || 'Pemain 2';
+
+            // Mulai game dengan mode 1v1
+            startGame('1v1');
+        }
+
+        function startGame(mode) {
+            gameMode = mode;
+            nameInputScreen.classList.remove('active');
+            modeSelection.classList.add('hidden');
+            gameScreen.classList.add('active');
+
+            if (mode === 'vsComputer') {
+                modeBadge.textContent = '🤖 Lawan Komputer';
+                player1Label.textContent = 'Anda (X)';
+                player2Label.textContent = 'Komputer (O)';
+            } else {
+                modeBadge.textContent = '👥 Mode 1v1';
+                player1Label.textContent = `${player1NameStr} (X)`;
+                player2Label.textContent = `${player2NameStr} (O)`;
+            }
+
+            resetScores();
+            restartGame();
+        }
+
+        function backToMenu() {
+            // Clear timers saat kembali ke menu
+            if (autoRestartTimer) {
+                clearTimeout(autoRestartTimer);
+                autoRestartTimer = null;
+            }
+            if (countdownInterval) {
+                clearInterval(countdownInterval);
+                countdownInterval = null;
+            }
+            
+            gameScreen.classList.remove('active');
+            modeSelection.classList.remove('hidden');
+            hideMessage();
+        }
+
+        function resetScores() {
+            scores = { player: 0, ai: 0, draw: 0 };
+            playerScoreEl.textContent = '0';
+            aiScoreEl.textContent = '0';
+            drawScoreEl.textContent = '0';
+        }
+
         function handleCellClick(e) {
             const cell = e.target;
             const index = cell.getAttribute('data-index');
 
-            // Cek apakah kotak sudah terisi, game sudah selesai, atau bukan giliran pemain
-            if (gameBoard[index] !== '' || !gameActive || currentPlayer === aiPlayer) {
+            if (gameBoard[index] !== '' || !gameActive) {
                 return;
             }
 
-            // Update kotak dengan X (pemain)
-            makeMove(index, humanPlayer);
-            playSound('move'); // Sound effect saat pemain bergerak
+            // Untuk mode vs Computer, cegah klik saat giliran AI
+            if (gameMode === 'vsComputer' && currentPlayer === aiPlayer) {
+                return;
+            }
 
-            // Cek hasil setelah pemain bergerak
+            makeMove(index, currentPlayer);
+            playSound('move');
+
             if (!checkResult()) {
-                // Jika game masih berlanjut, giliran komputer
-                currentPlayer = aiPlayer;
-                turnIndicator.textContent = 'Komputer berpikir...';
-                
-                // Delay sedikit agar terlihat natural
-                setTimeout(aiMove, 500);
+                if (gameMode === 'vsComputer') {
+                    if (currentPlayer === humanPlayer) {
+                        currentPlayer = aiPlayer;
+                        turnIndicator.textContent = 'Komputer berpikir...';
+                        setTimeout(aiMove, 500);
+                    } else {
+                        currentPlayer = humanPlayer;
+                        turnIndicator.textContent = 'Giliran Anda (X)';
+                    }
+                } else {
+                    // Mode 1v1
+                    currentPlayer = currentPlayer === 'X' ? 'O' : 'X';
+                    const currentPlayerName = currentPlayer === 'X' ? player1NameStr : player2NameStr;
+                    turnIndicator.textContent = `Giliran ${currentPlayerName} (${currentPlayer})`;
+                }
             }
         }
 
-        // Fungsi untuk membuat move (digunakan oleh pemain dan AI)
         function makeMove(index, player) {
             gameBoard[index] = player;
             cells[index].textContent = player;
             cells[index].classList.add('taken', 'animate');
         }
 
-        // Fungsi AI untuk memilih langkah
         function aiMove() {
             if (!gameActive) return;
 
-            // Strategi AI menggunakan algoritma Minimax sederhana
             let bestMove = getBestMove();
-            
             makeMove(bestMove, aiPlayer);
-            playSound('move'); // Sound effect saat AI bergerak
+            playSound('move');
 
-            // Cek hasil setelah AI bergerak
             if (!checkResult()) {
                 currentPlayer = humanPlayer;
                 turnIndicator.textContent = 'Giliran Anda (X)';
             }
         }
 
-        // Algoritma untuk mencari langkah terbaik AI
         function getBestMove() {
-            // Prioritas 1: Cek apakah AI bisa menang di langkah ini
             for (let i = 0; i < gameBoard.length; i++) {
                 if (gameBoard[i] === '') {
                     gameBoard[i] = aiPlayer;
@@ -495,7 +846,6 @@
                 }
             }
 
-            // Prioritas 2: Blok pemain agar tidak menang
             for (let i = 0; i < gameBoard.length; i++) {
                 if (gameBoard[i] === '') {
                     gameBoard[i] = humanPlayer;
@@ -507,62 +857,62 @@
                 }
             }
 
-            // Prioritas 3: Ambil tengah jika kosong
             if (gameBoard[4] === '') {
                 return 4;
             }
 
-            // Prioritas 4: Ambil sudut kosong
             const corners = [0, 2, 6, 8];
             const availableCorners = corners.filter(i => gameBoard[i] === '');
             if (availableCorners.length > 0) {
                 return availableCorners[Math.floor(Math.random() * availableCorners.length)];
             }
 
-            // Prioritas 5: Ambil sisi mana saja yang kosong
             const availableMoves = gameBoard.map((val, idx) => val === '' ? idx : null).filter(val => val !== null);
             return availableMoves[Math.floor(Math.random() * availableMoves.length)];
         }
 
-        // Fungsi untuk mengecek apakah pemain tertentu menang
         function checkWinner(player) {
             return winningConditions.some(condition => {
                 return condition.every(index => gameBoard[index] === player);
             });
         }
 
-        // Fungsi untuk mengecek hasil permainan
         function checkResult() {
             let roundWon = false;
             let winner = '';
 
-            // Cek apakah ada pemenang
-            if (checkWinner(humanPlayer)) {
+            if (checkWinner('X')) {
                 roundWon = true;
-                winner = 'Anda';
+                if (gameMode === 'vsComputer') {
+                    winner = 'Anda';
+                } else {
+                    winner = player1NameStr;
+                }
                 scores.player++;
                 updateScore('player');
-                playSound('win'); // Sound effect saat menang
-            } else if (checkWinner(aiPlayer)) {
+                playSound('win');
+            } else if (checkWinner('O')) {
                 roundWon = true;
-                winner = 'Komputer';
+                if (gameMode === 'vsComputer') {
+                    winner = 'Komputer';
+                } else {
+                    winner = player2NameStr;
+                }
                 scores.ai++;
                 updateScore('ai');
-                playSound('win'); // Sound effect saat komputer menang
+                playSound('win');
             }
 
             if (roundWon) {
-                // Ada pemenang!
                 showMessage(`🎉 ${winner} Menang!`);
                 gameActive = false;
                 return true;
             }
 
-            // Cek apakah papan penuh (seri)
             if (!gameBoard.includes('')) {
                 scores.draw++;
                 updateScore('draw');
-                playSound('draw'); // Sound effect saat seri
+                playSound('draw');
                 showMessage('🤝 Seri!');
                 gameActive = false;
                 return true;
@@ -571,7 +921,6 @@
             return false;
         }
 
-        // Fungsi untuk update tampilan skor
         function updateScore(type) {
             let scoreElement;
             if (type === 'player') {
@@ -585,41 +934,70 @@
                 drawScoreEl.textContent = scores.draw;
             }
 
-            // Tambahkan animasi saat skor bertambah
             scoreElement.classList.add('animate-score');
             setTimeout(() => {
                 scoreElement.classList.remove('animate-score');
             }, 500);
         }
 
-        // Fungsi untuk menampilkan pesan kemenangan/seri
         function showMessage(text) {
-            message.textContent = text;
+            message.innerHTML = text + '<div class="auto-restart-text">Restart otomatis dalam <span class="countdown" id="countdown">3</span> detik...</div>';
             overlay.classList.add('show');
             message.classList.add('show');
+            
+            // Mulai countdown
+            let seconds = 3;
+            const countdownEl = document.getElementById('countdown');
+            
+            countdownInterval = setInterval(() => {
+                seconds--;
+                if (countdownEl) {
+                    countdownEl.textContent = seconds;
+                }
+                
+                if (seconds <= 0) {
+                    clearInterval(countdownInterval);
+                }
+            }, 1000);
+            
+            // Auto restart setelah 3 detik
+            autoRestartTimer = setTimeout(() => {
+                hideMessage();
+                restartGame();
+            }, 3000);
         }
 
-        // Fungsi untuk menyembunyikan pesan
         function hideMessage() {
+            // Clear timers jika ada
+            if (autoRestartTimer) {
+                clearTimeout(autoRestartTimer);
+                autoRestartTimer = null;
+            }
+            if (countdownInterval) {
+                clearInterval(countdownInterval);
+                countdownInterval = null;
+            }
+            
             overlay.classList.remove('show');
             message.classList.remove('show');
         }
 
-        // Fungsi restart game
         function restartGame() {
-            // Reset semua variabel
             currentPlayer = humanPlayer;
             gameBoard = ['', '', '', '', '', '', '', '', ''];
             gameActive = true;
-            turnIndicator.textContent = 'Giliran Anda (X)';
+            
+            if (gameMode === 'vsComputer') {
+                turnIndicator.textContent = 'Giliran Anda (X)';
+            } else {
+                turnIndicator.textContent = `Giliran ${player1NameStr} (X)`;
+            }
 
-            // Bersihkan semua kotak
             cells.forEach(cell => {
                 cell.textContent = '';
                 cell.classList.remove('taken', 'animate');
             });
 
-            // Sembunyikan pesan jika ada
             hideMessage();
         }
     </script>
